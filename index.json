@@ -1,0 +1,92 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "MD",
+  "name": "MD"
+ },
+ "at": "2026-12-09T19:23:03Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 94272,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 11447,
+   "bytes": 899833,
+   "south": 45.286,
+   "north": 46.7882
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 9291,
+   "bytes": 899725,
+   "south": 46.7881,
+   "north": 46.8869
+  },
+  {
+   "file": "places/part-0003.json",
+   "count": 13009,
+   "bytes": 899737,
+   "south": 46.8869,
+   "north": 46.9899
+  },
+  {
+   "file": "places/part-0004.json",
+   "count": 12941,
+   "bytes": 899719,
+   "south": 46.9898,
+   "north": 47.0288
+  },
+  {
+   "file": "places/part-0005.json",
+   "count": 13365,
+   "bytes": 899767,
+   "south": 47.0287,
+   "north": 47.065
+  },
+  {
+   "file": "places/part-0006.json",
+   "count": 12549,
+   "bytes": 899747,
+   "south": 47.0649,
+   "north": 47.2405
+  },
+  {
+   "file": "places/part-0007.json",
+   "count": 11581,
+   "bytes": 899765,
+   "south": 47.2404,
+   "north": 47.8046
+  },
+  {
+   "file": "places/part-0008.json",
+   "count": 10089,
+   "bytes": 705180,
+   "south": 47.8047,
+   "north": 48.49
+  }
+ ],
+ "bytes": 7003473,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
+  "count": 2318,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 2318,
+    "bytes": 176090,
+    "south": 45.4825,
+    "north": 48.469
+   }
+  ],
+  "bytes": 176090
+ },
+ "repository": "civic-perks-osm-md",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 0
+}
