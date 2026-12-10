@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":47.11,"west":29.32,"north":47.12,"east":29.33},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4377005506",47.11892,29.32899,"АГНКС Метан","amenity/fuel"],["way/238141503",47.11994,29.32659,"ООО «Агро Компакт»","landuse/industrial"]]}

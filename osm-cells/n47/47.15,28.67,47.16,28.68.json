@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":47.15,"west":28.67,"north":47.16,"east":28.68},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/8544882725",47.15022,28.67983,"Biserica","amenity/place_of_worship"],["way/777167281",47.15085,28.67731,"","amenity/school"]]}

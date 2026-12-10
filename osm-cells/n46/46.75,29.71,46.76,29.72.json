@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":46.75,"west":29.71,"north":46.76,"east":29.72},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/229557788",46.75054,29.71411,"ВетБиоФарм","landuse/industrial"],["node/10050390844",46.75094,29.71379,"Улица Фрунзе","amenity/bus_station"]]}

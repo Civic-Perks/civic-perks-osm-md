@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":48.11,"west":28.02,"north":48.12,"east":28.03},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/753509125",48.11345,28.02156,"Cimitir","landuse/cemetery"],["node/8796472205",48.11409,28.02009,"","historic/memorial"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":48.12,"west":28.74,"north":48.13,"east":28.75},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5741543024",48.12229,28.74113,"","tourism/attraction"],["way/491864977",48.12873,28.74119,"Таможенный пост ПМР","amenity/police"]]}
