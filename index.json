@@ -4,70 +4,70 @@
   "iso": "MD",
   "name": "Moldova"
  },
- "at": "2026-12-09T19:23:03Z",
+ "at": "2026-12-23T10:21:27Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
- "count": 94272,
+ "count": 94339,
  "parts": [
   {
    "file": "places/part-0001.json",
-   "count": 11447,
-   "bytes": 899833,
+   "count": 11449,
+   "bytes": 899777,
    "south": 45.286,
    "north": 46.7882
   },
   {
    "file": "places/part-0002.json",
-   "count": 9291,
-   "bytes": 899725,
+   "count": 9283,
+   "bytes": 899746,
    "south": 46.7881,
    "north": 46.8869
   },
   {
    "file": "places/part-0003.json",
-   "count": 13009,
-   "bytes": 899737,
-   "south": 46.8869,
+   "count": 13008,
+   "bytes": 899728,
+   "south": 46.8868,
    "north": 46.9899
   },
   {
    "file": "places/part-0004.json",
-   "count": 12941,
-   "bytes": 899719,
+   "count": 12953,
+   "bytes": 899779,
    "south": 46.9898,
-   "north": 47.0288
+   "north": 47.0287
   },
   {
    "file": "places/part-0005.json",
-   "count": 13365,
-   "bytes": 899767,
-   "south": 47.0287,
-   "north": 47.065
+   "count": 13359,
+   "bytes": 899793,
+   "south": 47.0286,
+   "north": 47.0649
   },
   {
    "file": "places/part-0006.json",
-   "count": 12549,
-   "bytes": 899747,
-   "south": 47.0649,
-   "north": 47.2405
+   "count": 12548,
+   "bytes": 899753,
+   "south": 47.0648,
+   "north": 47.2392
   },
   {
    "file": "places/part-0007.json",
-   "count": 11581,
-   "bytes": 899765,
-   "south": 47.2404,
-   "north": 47.8046
+   "count": 11594,
+   "bytes": 899769,
+   "south": 47.2391,
+   "north": 47.8019
   },
   {
    "file": "places/part-0008.json",
-   "count": 10089,
-   "bytes": 705180,
-   "south": 47.8047,
+   "count": 10145,
+   "bytes": 709957,
+   "south": 47.8018,
    "north": 48.49
   }
  ],
- "bytes": 7003473,
+ "bytes": 7008302,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
@@ -78,15 +78,24 @@
    {
     "file": "cities/part-0001.json",
     "count": 2318,
-    "bytes": 176090,
+    "bytes": 176095,
     "south": 45.4825,
     "north": 48.469
    }
   ],
-  "bytes": 176090
+  "bytes": 176095
+ },
+ "transport": {
+  "schema": "civic-perks.osm-transport/country/1",
+  "at": "2026-12-23T10:21:27Z",
+  "count": 4891,
+  "routes": 384,
+  "parts": 1,
+  "routeParts": 1,
+  "index": "transport/index.json"
  },
  "repository": "civic-perks-osm-md",
  "repositoryOf": 1,
  "repositoryIndex": 1,
- "cells": 9114
+ "cells": 9099
 }

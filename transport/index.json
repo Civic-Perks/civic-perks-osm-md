@@ -1,0 +1,36 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "MD",
+  "name": "Moldova"
+ },
+ "at": "2026-12-23T10:21:27Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 4891,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 4891,
+   "bytes": 611145,
+   "south": 45.4714,
+   "north": 48.4781
+  }
+ ],
+ "bytes": 611145,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 384,
+  "parts": [
+   {
+    "file": "transport/routes/part-0001.json",
+    "count": 384,
+    "bytes": 207819
+   }
+  ],
+  "bytes": 207819,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}
